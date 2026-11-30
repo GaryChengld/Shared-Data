@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-11-30T08:34:37-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7297.49,
+      "daily_high": 7304.1,
+      "daily_low": 7211.46,
+      "open": 7262.61
+    },
+    "vix": 23.81,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 23.46,
+    "spx_future": 0.6
+  },
+  "gex_data": {
+    "net_gex_min": -45.67,
+    "net_gex_max": -27.51,
+    "gamma_regime": "Negative in the latest verified models: SquawkFlow November 27 morning -45.67B using November 25 settled OI; Bullflow November 27 close -27.51B covering December 18 and later expirations. USD billions per 1% move; different vintages and coverage, not a confidence interval.",
+    "gamma_flip": 7413,
+    "call_wall": 8100,
+    "put_wall": 7000,
+    "largest_negative_gamma_strike": 8000,
+    "largest_positive_gamma_strike": 8200
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Modeled short gamma in the broader book; SquawkFlow November 27 flip 7413 is a stale reference, not a refreshed November 30 level. SpotGamma reported a different call wall of 7250 and negative gamma across its listed range. Actual dealer inventory is unknown.",
+    "volatility_behavior": "Negative gamma may amplify directional moves. Bullflow identifies negative exposure at 7300 and 7250 as well as its largest negative strike at 8000. Expired Friday 0DTE positions should not be carried into Monday.",
+    "expected_behavior": "SPX gained 1.60% Friday. AP reported Monday S&P 500 futures up 0.6%; exact quote time and settlement basis were not independently verified. Watch 7211, 7250, 7297-7304 and 7413. AI-sector rebound, month-end flows and Friday employment data are relevant risks. Yahoo VIX quote at 06:20 ET was 23.46."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.35,
+    "put_call_ratio_volume": 1.1,
+    "skew": "I Love Vol November 27 one-month 25-delta put-minus-call risk reversal 7.1 volatility points, 81st percentile.",
+    "zero_dte_dominance": "Monday realized share is unavailable before the open. Obelion reports 2141686 contracts in Friday expiry at 13:00 ET; compared with Options Analysis Suite rounded total of 3.5M, approximately 61% on a cross-source basis, not a verified final share."
+  },
+  "volatility_surface": {
+    "vix": 23.46,
+    "iv_30d_range": [
+      19.4,
+      19.4
+    ],
+    "iv_percentile": 89,
+    "term_structure": "I Love Vol November 27 close: 1W 21.4%, 1M 19.4%, 3M 19.2%, 1Y 20.4%. Mild front-end inversion of 0.2 volatility points between one and three months; 21-day realized volatility 31.2%. VIX Friday close 23.81; Monday 06:20 ET indication 23.46."
+  }
+}
