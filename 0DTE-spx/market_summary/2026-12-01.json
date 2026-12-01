@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-01T08:30:39-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7344.73,
+      "daily_high": 7372.7,
+      "daily_low": 7304.94,
+      "open": 7328.27
+    },
+    "vix": 21.96,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 21.16,
+    "spx_future": 0.26
+  },
+  "gex_data": {
+    "net_gex_min": -30.31,
+    "net_gex_max": -26.51,
+    "gamma_regime": "Negative in broader SPX models: SquawkFlow Nov 30 morning -30.31B, I Love Vol Nov 30 close -29.3B, Bullflow closing SPX book -26.51B USD per 1% move. Sikuli narrower strike-band estimate -2.72B is not comparable. Dec 1 refreshed levels not verified.",
+    "gamma_flip": 7438,
+    "call_wall": 8000,
+    "put_wall": 7000,
+    "largest_negative_gamma_strike": 8000,
+    "largest_positive_gamma_strike": 8200
+  },
+  "dealer_positioning": {
+    "gamma_regime": "I Love Vol closing full-chain flip 7438; SquawkFlow prior morning flip 7424; Sikuli 7379. Seven-day gamma is positive at 3.9B in I Love Vol, despite negative aggregate gamma. Dealer inventory is modeled, not observed.",
+    "volatility_behavior": "Broad short gamma may amplify directional moves, while positive near-term gamma may dampen them. Bullflow signed extremes cover Dec 18 and later; SPXW separately shows negative gamma at 7250 and positive gamma at 7345.",
+    "expected_behavior": "SPX gained 0.65% Nov 30, led by AI shares despite weak breadth. Saxo reports ES 7369.75, up 0.26% versus settlement at 00:00 ET; Yahoo spot VIX 21.16 at 05:28 ET. Quotes are not synchronized. Watch 7305, 7345, 7373, 7379 and 7424-7438. SpotGamma prior-session walls are 7300 and 7500; SquawkFlow walls are 7250 and 8100. Payrolls Friday and rate expectations remain risks. Prior-close implied next-day move is approximately 0.79%, or 58 points."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": null,
+    "put_call_ratio_volume": null,
+    "skew": "I Love Vol Nov 30 one-month 25-delta put-minus-call risk reversal 6.6 volatility points, 79th percentile; butterfly 0.67. Bullflow sampled block premium ratio 0.94 is not a contract-volume ratio.",
+    "zero_dte_dominance": "Dec 1 realized cash-session share is unavailable before the open. Sikuli Nov 30 snapshot attributes 24% of modeled gamma to 0-1DTE and 33% to expiries within seven days; these are gamma shares, not volume shares."
+  },
+  "volatility_surface": {
+    "vix": 21.16,
+    "iv_30d_range": [
+      17.5,
+      17.5
+    ],
+    "iv_percentile": 85,
+    "term_structure": "I Love Vol Nov 30 ATM IV: 1W 17.7%, 1M 17.5%, 3M 17.4%, 1Y 18.5%. Slight 1M-3M inversion of 0.1 volatility points. 21-day realized volatility 31.3%. VIX-style 30-day variance-swap volatility 21.6. Spot VIX closed 21.96 and was indicated at 21.16 at 05:28 ET Dec 1."
+  }
+}
