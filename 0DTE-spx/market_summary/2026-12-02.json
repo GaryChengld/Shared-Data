@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-02T08:25:41-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7404.2,
+      "daily_high": 7417.36,
+      "daily_low": 7350.23,
+      "open": 7368.47
+    },
+    "vix": 19.26,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 19.81,
+    "spx_future": -0.39
+  },
+  "gex_data": {
+    "net_gex_min": -29.99,
+    "net_gex_max": 3.9,
+    "gamma_regime": "Mixed, predominantly negative across broader models. USD billions per 1% SPX move: SquawkFlow December 1 morning -29.99B, Bullflow December 1 close -10.61B, SPX Lens -10.34B, ZeroGEX -1.37B and Sikuli Research +3.90B. The range represents model dispersion across different methodologies and snapshots, not a statistical confidence interval.",
+    "gamma_flip": 7430,
+    "call_wall": 8000,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 8000
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Transition zone with conflicting dealer gamma estimates. December 1 closing flip estimates include Sikuli 7385, ZeroGEX 7416, SquawkFlow 7443.07 and SPX Lens 7446.10. Selected rounded median is 7430. Bullflow identifies 7300 as the largest negative gamma strike and 8000 as the largest positive gamma strike. December 2 refreshed full-chain positioning is not yet verified.",
+    "volatility_behavior": "Broader negative gamma may amplify declines, while positive gamma in narrower models could dampen movements above their respective flip levels. Sikuli reports a transition from negative to positive gamma during December 1. ZeroGEX identifies nearer-term walls at 7400 and 7500. The decline in VIX and normalization of the implied volatility term structure indicate reduced immediate hedging pressure, but do not eliminate downside risk.",
+    "expected_behavior": "SPX gained 0.81% on December 1, its third consecutive positive session. December ES was quoted at 7386.25 versus the prior settlement of 7415.25, down 0.39%. Reuters subsequently reported futures down 0.04%, indicating an overnight recovery from earlier weakness. AI-sector momentum is weakening, with semiconductor shares under pressure. Monitor 7300, 7345-7350, 7385, 7400, 7416-7417, 7443-7446 and 7500. Market Chameleon overnight December 2 ATM straddle was 50.68 points, implying approximately 0.69% movement around the options-implied index level of 7382.34. Private payrolls, Friday employment data, oil prices and next week's Federal Reserve decision remain relevant risks. Exact December 1 NYSE advance-decline breadth was not verified."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.48,
+    "put_call_ratio_volume": 1.12,
+    "skew": "I Love Vol December 1 closing one-month 25-delta put-minus-call risk reversal was 5.2 volatility points, at the 61st percentile of its one-year distribution. The 25-delta butterfly was 0.65. Downside protection remains more expensive than comparable upside exposure, although skew has moderated. SPX Lens closing open-interest put/call ratio was 1.48. Market Chameleon December 2 overnight volume ratio was 1.12, based on 23273 puts and 20712 calls.",
+    "zero_dte_dominance": "Market Chameleon December 2 Global Trading Hours snapshot at 23:24 ET on December 1 recorded 33434 same-day expiry contracts out of 43985 total contracts, representing 76.0% of overnight volume. December 2 expiry ATM IV was 16.4%, with an ATM straddle of 50.68 points. This is observed overnight trading for the current trading date, not the realized regular-session 0DTE share. Sikuli December 1 closing model attributed 16% of gamma to 0-1DTE contracts and 27% to expirations within seven days."
+  },
+  "volatility_surface": {
+    "vix": 19.81,
+    "iv_30d_range": [
+      15.5,
+      16
+    ],
+    "iv_percentile": 75,
+    "term_structure": "I Love Vol December 1 closing ATM IV: 1W 14.4%, 1M 15.5%, 3M 16.5%, 1Y 18.8%. The upward-sloping term structure indicates normalization following November's volatility inversion. Market Chameleon December 2 overnight IV30 was 16.0%, with IV rank 73, which is distinct from IV percentile. December 1 one-month IV percentile was 75 according to I Love Vol. The 21-day realized volatility was 30.7%. Sikuli reported VIX/VIX3M of 19.33/20.79, approximately 0.93. Yahoo historical VIX closed at 19.26 on December 1 and was quoted at 19.81 at 03:34 ET December 2. Futures, spot VIX and options snapshots are not synchronized."
+  }
+}
