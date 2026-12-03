@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-03T08:26:22-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7401.26,
+      "daily_high": 7427.36,
+      "daily_low": 7381.75,
+      "open": 7390.68
+    },
+    "vix": 18.38,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": null,
+    "spx_future": -1.2
+  },
+  "gex_data": {
+    "net_gex_min": -22.8,
+    "net_gex_max": 7.02,
+    "gamma_regime": "Mixed across December 2 models, with broader negative exposure. USD billions per 1% move: Amon Hen -22.8, Bullflow -16.22, GEX Metrix -4.7, Sikuli +1.45 and Data for Traders +7.02. Coverage differs and this is model dispersion, not a confidence interval.",
+    "gamma_flip": 7412,
+    "call_wall": 7500,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 8200
+  },
+  "dealer_positioning": {
+    "gamma_regime": "December 2 flip estimates are 7400, 7401, 7423 and 7454.42; rounded median 7412. Amon Hen and GEX Metrix indicate negative gamma; Sikuli and Data for Traders indicate positive gamma near the prior close. Dealer inventory is inferred.",
+    "volatility_behavior": "A decline below the flip cluster could amplify directional moves. Positive gamma near the prior close may no longer apply after the overnight selloff. Bullflow signed strike extremes cover December 18 and later expirations.",
+    "expected_behavior": "SPX closed down 0.04% on December 2. Barron's reported S&P 500 futures down 1.20% about two hours before the December 3 open; exact settlement basis was not independently verified. Earlier MarketWatch reports showed smaller declines. Technology and cybersecurity concerns, cryptocurrency weakness and Friday payrolls are relevant risks. Monitor 7300, 7347, 7382-7385, 7400-7427 and 7454-7500. Amon Hen prior-close expected range is 7347.20-7455.32, not a refreshed opening forecast. Exact NYSE breadth and current spot VIX were not verified."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.17,
+    "put_call_ratio_volume": 1.05,
+    "skew": "I Love Vol December 2 one-month 25-delta put-minus-call risk reversal 4.6 volatility points, 43rd percentile; butterfly 0.62. OI ratio is from Data for Traders; volume ratio is from Market Chameleon regular-session data.",
+    "zero_dte_dominance": "December 2 regular-session 0DTE volume was 3690232 of 5089271 contracts, approximately 73% according to Market Chameleon. December 3 realized share is not yet verified. Sikuli December 2 model attributed 16% of gamma to 0-1DTE and 27% to expirations within seven days."
+  },
+  "volatility_surface": {
+    "vix": null,
+    "iv_30d_range": [
+      14.4,
+      14.8
+    ],
+    "iv_percentile": 59,
+    "term_structure": "I Love Vol December 2 ATM IV: 1W 14.0%, 1M 14.4%, 3M 15.4%, 1Y 17.1%; upward-sloping term structure. Market Chameleon regular-session IV30 14.8%, IV rank 64, distinct from percentile. I Love Vol one-month IV percentile 59 and 21-day realized volatility 30.7%. Prior spot VIX close 18.38; current spot VIX unavailable. VIX futures are not substituted for spot."
+  }
+}
