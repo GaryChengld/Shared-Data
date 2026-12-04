@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-04T08:29:27-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7405.98,
+      "daily_high": 7421.78,
+      "daily_low": 7345.47,
+      "open": 7356.76
+    },
+    "vix": 18.46,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 20.06,
+    "spx_future": -0.6
+  },
+  "gex_data": {
+    "net_gex_min": -27,
+    "net_gex_max": -3.7,
+    "gamma_regime": "Negative across December 3 models. USD billions per 1% move: GammaFlip -27, Stocknear all expiries -22.4, Amon Hen -17.02 and Sikuli -3.7. Different coverage and methodologies; December 4 refreshed levels not verified.",
+    "gamma_flip": 7445,
+    "call_wall": 7600,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 7600
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Modeled short gamma. Closing flip estimates span 7413 to 7461; median approximately 7445. Actual dealer inventory is unknown.",
+    "volatility_behavior": "Negative gamma may reinforce directional moves. Overnight volatility is elevated; payrolls may materially change positioning and implied volatility.",
+    "expected_behavior": "December 3 SPX rose 0.064%. AP reports S&P 500 futures down 0.6%; settlement basis and exact quote time not independently verified. Market Chameleon options-implied SPX was 7366.80 at 06:39 ET. Reference levels are 7300, 7345-7346, 7380, 7406, 7413-7422, 7445-7466 and 7500-7600. Amon Hen prior-close one-sigma range is 7346.01-7465.95. Payrolls, AI revenue concerns and cryptocurrency weakness are relevant risks. Exact NYSE ADD unavailable."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.36,
+    "put_call_ratio_volume": 1.04,
+    "skew": "December 3 I Love Vol one-month 25-delta put-minus-call risk reversal 4.9 volatility points, 52nd percentile; butterfly 0.66. All-expiry OI ratio 1.36 from Options Analysis Suite and OptionCharts; overnight volume ratio 1.04 from Market Chameleon at 06:39 ET.",
+    "zero_dte_dominance": "December 4 overnight snapshot at 06:39 ET: 162133 of 209728 contracts were same-day expiry, approximately 77%. December 3 regular-session share was 74%. Current regular-session share is not yet observable."
+  },
+  "volatility_surface": {
+    "vix": 20.06,
+    "iv_30d_range": [
+      14.1,
+      16.3
+    ],
+    "iv_percentile": 55,
+    "term_structure": "December 3 I Love Vol ATM IV: 1W 14.8%, 1M 14.1%, 3M 15.2%, 1Y 16.9%. One-month to three-month slope remains upward, with a one-week hump. Cboe closing IV30 14.2%; Market Chameleon December 4 overnight IV30 16.3%, IV rank 67, distinct from percentile. Range combines prior-close and overnight observations. Yahoo spot VIX 20.06 at 07:18 ET versus prior close 18.46. Quotes are not synchronized."
+  }
+}
