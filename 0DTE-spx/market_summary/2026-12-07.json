@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-07T08:27:42-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7297.07,
+      "daily_high": 7372.14,
+      "daily_low": 7269.2,
+      "open": 7351.69
+    },
+    "vix": 21.67,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 22.13,
+    "spx_future": -0.22
+  },
+  "gex_data": {
+    "net_gex_min": -84.7,
+    "net_gex_max": -22.07,
+    "gamma_regime": "Negative across available models. USD billions per 1% move: Theta Vantage -84.7, Amon Hen -53.73, GEX Metrix -25.77, SquawkFlow -24.86 and Sikuli -22.07. Different expiry coverage and snapshot times; range is model dispersion.",
+    "gamma_flip": 7436.78,
+    "call_wall": 7600,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 7600
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Modeled negative gamma. Median of five flip estimates: 7416, 7424.43, 7436.78, 7474.21 and 7565. Walls use the prevailing Friday model cluster; GEX Metrix Monday 04:45 ET reports both walls at 7000 under a different methodology.",
+    "volatility_behavior": "Dealer hedging may reinforce moves below the flip. Theta Vantage identifies 7300 as its largest absolute negative exposure; Sikuli identifies 7600 as its maximum positive strike. Actual dealer inventory is unknown.",
+    "expected_behavior": "Friday SPX fell 1.47%. Reuters reports Monday S&P 500 futures down 0.22%; exact settlement basis was not independently verified. AI-sector weakness and Wednesday's Fed decision are key risks. Reference levels include 7205-7209, 7250, 7269, 7297-7300, 7350, 7385-7390 and 7416-7474. Prior-close expected ranges from Amon Hen and Theta Vantage are 7209.24-7384.90 and 7205.18-7388.96. Exact NYSE ADD unavailable."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": null,
+    "put_call_ratio_volume": 0.95,
+    "skew": "I Love Vol December 4 one-month 25-delta put-minus-call risk reversal 6.6 volatility points, 79th percentile; butterfly 0.79. Market Chameleon overnight volume ratio 0.95 versus Friday regular-session 1.20. Aggregate OI ratio unverified.",
+    "zero_dte_dominance": "December 7 overnight snapshot at 23:19 ET December 6: 41230 of 55147 contracts, 74.8%. Friday regular-session share 73.3%. Monday regular-session share is not yet observable."
+  },
+  "volatility_surface": {
+    "vix": 22.13,
+    "iv_30d_range": [
+      16.4,
+      19
+    ],
+    "iv_percentile": 81,
+    "term_structure": "I Love Vol December 4 ATM IV: 1W 18.9%, 1M 16.4%, 3M 16.8%, 1Y 17.5%. Front-end hump with upward 1M-3M slope. Cboe closing IV30 16.576%; Market Chameleon Friday IV30 17.9% and Monday overnight 19.0%, IV rank 85, distinct from percentile. Range combines different models and times. Yahoo spot VIX 22.13 at 06:10 ET versus Friday close 21.67."
+  }
+}
