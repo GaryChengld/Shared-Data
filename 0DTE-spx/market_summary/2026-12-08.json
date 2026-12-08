@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-08T08:34:05-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7222.54,
+      "daily_high": 7265.63,
+      "daily_low": 7200.67,
+      "open": 7259.1
+    },
+    "vix": 23.26,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 22.23,
+    "spx_future": 0.41
+  },
+  "gex_data": {
+    "net_gex_min": -80.6,
+    "net_gex_max": -35.92,
+    "gamma_regime": "Negative across December 7 closing models: Theta Vantage -80.6B, Amon Hen -63.47B, GEX Metrix -36.51B and Sikuli -35.92B USD per 1% move. Coverage differs. SquawkFlow prior morning -50.92B; undated ZTRADEZ -4.24B excluded from range.",
+    "gamma_flip": 7419.28,
+    "call_wall": 7600,
+    "put_wall": 7250,
+    "largest_negative_gamma_strike": 7250,
+    "largest_positive_gamma_strike": 7600
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative modeled gamma. Median of closing flips 7395.79, 7410, 7428.55 and 7806 is 7419.275, rounded to 7419.28. Walls reflect the prevailing broader-model cluster; GEX Metrix reports both walls at 7000. Theta Vantage identifies 7250 as its largest negative strike; Sikuli identifies 7600 as its maximum positive strike.",
+    "volatility_behavior": "Short gamma may reinforce price movements in either direction. Actual dealer inventory is unobservable. Sikuli attributes 18% of gamma to 0-1DTE and 28% to expirations within seven days.",
+    "expected_behavior": "SPX fell 1.02% Monday. December ES reported at 7261.25, up 0.41%, in the 07:30 ET STL.News edition using Investing.com delayed quotes; settlement basis not independently confirmed. Indicative VIX 22.23 in the same edition. Reference levels include 7100, 7143-7151, 7200-7225, 7250-7266, 7294-7302 and 7396-7449. Prior-close expected ranges from Amon Hen and Theta Vantage are 7150.84-7294.24 and 7142.91-7302.17. Fed decision Wednesday and technology-sector rebound are key risks. Exact NYSE ADD unavailable."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.39,
+    "put_call_ratio_volume": 0.97,
+    "skew": "I Love Vol December 7 one-month 25-delta put-minus-call risk reversal 7.0 volatility points, 80th percentile; butterfly 0.73. OI ratio 1.39 calculated from GEX Metrix 5276731 puts and 3798482 calls for expirations December 8-18 only, not all expirations.",
+    "zero_dte_dominance": "Market Chameleon December 8 overnight snapshot at 23:49 ET December 7: 30727 of 38266 contracts, 80.3%. Same-day ATM straddle 56.38 points around options-implied SPX 7242.86. Regular-session share not yet observable."
+  },
+  "volatility_surface": {
+    "vix": 22.23,
+    "iv_30d_range": [
+      18.4,
+      19.2
+    ],
+    "iv_percentile": 87,
+    "term_structure": "I Love Vol December 7 ATM IV: 1W 20.7%, 1M 18.4%, 3M 18.1%, 1Y 18.1%. Front-end inversion of 0.3 volatility points between one and three months. Market Chameleon overnight IV30 18.9%, prior regular and curb IV30 19.2%; IV rank 88 differs from percentile. Prior VIX close 23.26. Current indicative VIX and futures quotes are delayed and not synchronized."
+  }
+}
