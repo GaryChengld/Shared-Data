@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-09T08:28:41-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7257.08,
+      "daily_high": 7270.1,
+      "daily_low": 7204.89,
+      "open": 7235.29
+    },
+    "vix": 21.83,
+    "add_nyse": -200
+  },
+  "premarket": {
+    "vix": 23.04,
+    "spx_future": -0.54
+  },
+  "gex_data": {
+    "net_gex_min": -71.3,
+    "net_gex_max": -25.28,
+    "gamma_regime": "Negative across December 8 closing models. USD billions per 1% move: GammaFlip -71.3, Amon Hen -59.73, Bullflow -42.78, GEX Metrix -29.53 and Sikuli -25.28. Expiry coverage differs; range is model dispersion.",
+    "gamma_flip": 7432.61,
+    "call_wall": 7400,
+    "put_wall": 7250,
+    "largest_negative_gamma_strike": 7250,
+    "largest_positive_gamma_strike": 7400
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative modeled gamma. Median of closing flip estimates 7387, 7426.22, 7439 and 7704 is 7432.61. Walls and signed extremes reflect the prevailing GammaFlip and Amon Hen cluster. Bullflow longer-dated book instead identifies 8000 negative and 8200 positive. Actual dealer inventory is unknown.",
+    "volatility_behavior": "Short gamma may amplify moves in either direction. Elevated same-day implied volatility reflects FOMC event risk. Sikuli attributes 18% of gamma to 0-1DTE and 28% to expirations within seven days.",
+    "expected_behavior": "SPX rose 0.48% Tuesday. Reuters reports ES futures down 0.54% at 06:45 ET; settlement basis not independently verified. SquawkFlow delayed spot VIX 23.04 at 05:15 ET. Reference levels: 7151, 7174, 7200-7205, 7250-7270, 7285, 7325, 7340 and 7387-7439. Amon Hen prior-close one-sigma range 7173.72-7340.44. FOMC statement at 14:00 ET and press conference at 14:30 ET; Reuters reports expectations of a 25 bp hike. Broadcom and Adobe earnings follow the close. NYSE ADD is a Stage2Stocks universe estimate of 804 advances minus 1004 declines, not verified exchange-wide ADD."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.39,
+    "put_call_ratio_volume": 0.76,
+    "skew": "I Love Vol December 8 one-month 25-delta put-minus-call risk reversal 6.6 volatility points, 78th percentile; butterfly 0.73. Obelion closing all-expiry OI ratio 1.39. Market Chameleon overnight volume ratio 0.76 at 05:59 ET.",
+    "zero_dte_dominance": "December 9 overnight snapshot at 05:59 ET: 63911 of 88927 contracts, 71.9%. Same-day ATM IV 28.6%, straddle 67 points around options-implied SPX 7217.70. Regular-session share not yet observable."
+  },
+  "volatility_surface": {
+    "vix": 23.04,
+    "iv_30d_range": [
+      17.4,
+      19
+    ],
+    "iv_percentile": 84,
+    "term_structure": "I Love Vol December 8 ATM IV: 1W 19.5%, 1M 17.4%, 3M 17.4%, 1Y 17.8%. Front-end hump and flat one-to-three-month slope. Market Chameleon December 9 overnight IV30 19.0%, IV rank 85, distinct from percentile. Range combines closing and overnight observations. Prior VIX close 21.83; Yahoo spot 22.93 at 05:27 ET and SquawkFlow 23.04 at 05:15 ET. Quotes are not synchronized."
+  }
+}
