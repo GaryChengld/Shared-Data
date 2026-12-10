@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-10T08:32:12-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7258.07,
+      "daily_high": 7287.51,
+      "daily_low": 7157.31,
+      "open": 7239.39
+    },
+    "vix": 20.73,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 21.55,
+    "spx_future": -0.62
+  },
+  "gex_data": {
+    "net_gex_min": -49.4,
+    "net_gex_max": -26,
+    "gamma_regime": "Negative across models: GammaFlip -49.4B, Options Flow -47.09B, GEX Metrix -31.12B and Sikuli -26B USD per 1% move. Different expiry coverage and observation times.",
+    "gamma_flip": 7371,
+    "call_wall": 7500,
+    "put_wall": 7250,
+    "largest_negative_gamma_strike": 7250,
+    "largest_positive_gamma_strike": 8000
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative modeled gamma. Median of flip estimates 7339.25, 7365, 7377 and 7551 is 7371. Walls use Sikuli December 9 late-session model; GammaFlip all-expiry signed peaks are 7250 and 8000. GEX Metrix December 10 05:45 ET reports both walls at 7000.",
+    "volatility_behavior": "Short gamma may amplify moves in either direction. Sikuli attributes 16% of gamma to 0-1DTE and 25% to expirations within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX finished nearly unchanged after a wide December 9 range. Barron's reports futures down 0.62%; settlement basis not independently verified. Yahoo spot VIX 21.55 at 07:09 ET. Watch 7157, 7200, 7250-7258, 7275, 7288 and 7339-7377. Hawkish Fed hike, AI infrastructure financing concerns and the 08:30 ET CPI release are key risks; CPI outcome not verified. Exact NYSE ADD unavailable."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.39,
+    "put_call_ratio_volume": 1.03,
+    "skew": "I Love Vol December 9 one-month 25-delta put-minus-call risk reversal 6.1 volatility points, 73rd percentile; butterfly 0.68. Obelion closing OI ratio covers all expirations within 20% of spot.",
+    "zero_dte_dominance": "Market Chameleon December 10 overnight snapshot at 23:49 ET December 9: 57345 of 72614 contracts, 79.0%. Same-day ATM IV 25.7%, straddle 76.44 points around options-implied SPX 7217.26. Regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 21.55,
+    "iv_30d_range": [
+      16.8,
+      18.7
+    ],
+    "iv_percentile": 83,
+    "term_structure": "I Love Vol December 9 ATM IV: 1W 17.4%, 1M 16.8%, 3M 17.0%, 1Y 17.7%. Mild front-end hump and upward one-to-three-month slope. Cboe closing IV30 17.029%; Market Chameleon overnight IV30 18.7%, IV rank 84 distinct from percentile. Quotes are not synchronized."
+  }
+}
