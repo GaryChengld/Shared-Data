@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-11T08:29:04-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7046.57,
+      "daily_high": 7266.13,
+      "daily_low": 7038.67,
+      "open": 7206.08
+    },
+    "vix": 26.23,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 25.14,
+    "spx_future": 0.04
+  },
+  "gex_data": {
+    "net_gex_min": -95.6,
+    "net_gex_max": -41.67,
+    "gamma_regime": "Negative across GammaFlip, Sikuli, Bullflow and GEX Metrix; USD billions per 1% move. Different expiry coverage and snapshot times.",
+    "gamma_flip": 7402,
+    "call_wall": 7095,
+    "put_wall": 7000,
+    "largest_negative_gamma_strike": 7100,
+    "largest_positive_gamma_strike": 8100
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative modeled gamma. Median of GammaFlip 7375, Sikuli 7402 and GEX Metrix 7777. Walls use Sikuli; GEX Metrix reports both at 7000. Signed peaks use GammaFlip all-expiry model; Bullflow longer-dated peaks are 7300 negative and 7000 positive.",
+    "volatility_behavior": "Short gamma may amplify directional moves. Sikuli estimates 18% of gamma in 0-1DTE and 23% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX fell 2.91% on December 10. December ES quoted at 7055.50, up 2.50 versus implied reference 7053.00; settlement basis not independently confirmed. Yahoo spot VIX 25.14 at 06:52 ET. AI infrastructure concerns remain relevant. Watch 6990.50, 7000, 7038.67, 7046.57, 7095-7100 and 7200. Overnight options-implied SPX 7049.50 with straddle 73.06 points. Exact NYSE ADD unavailable."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.38,
+    "put_call_ratio_volume": 1.09,
+    "skew": "December 10 I Love Vol one-month 25-delta put-minus-call risk reversal 8.2 volatility points, 87th percentile; butterfly 0.72. Obelion OI ratio covers all expirations within 20% of spot.",
+    "zero_dte_dominance": "Market Chameleon December 11 overnight at 07:54 ET: 138233 of 206602 contracts, 66.9%. Same-day ATM IV 35.5%, straddle 73.06 points. December 10 regular-session share 66.3%; current regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 25.14,
+    "iv_30d_range": [
+      21.6,
+      22.6
+    ],
+    "iv_percentile": 94,
+    "term_structure": "I Love Vol December 10 ATM IV: 1W 25.0%, 1M 21.6%, 3M 20.1%, 1Y 19.1%. Inverted curve. Market Chameleon prior regular-session IV30 22.6%, overnight 22.4%, IV rank 96 distinct from percentile. Quotes are not synchronized."
+  }
+}
