@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-14T08:28:19-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7066.17,
+      "daily_high": 7124.74,
+      "daily_low": 7029.13,
+      "open": 7035.73
+    },
+    "vix": 23.25,
+    "add_nyse": 76
+  },
+  "premarket": {
+    "vix": 23.59,
+    "spx_future": 0.18
+  },
+  "gex_data": {
+    "net_gex_min": -54.4,
+    "net_gex_max": -27.3,
+    "gamma_regime": "Negative across Amon Hen (-54.40), Bullflow (-47.88), Sikuli (-42.00) and GEX Metrix (-27.30), in USD billions per 1% move. Friday closing and Monday premarket models have different expiry coverage. Wave Radar also reports negative GEX of -2.28B, excluded from the range because its normalization is unverified.",
+    "gamma_flip": 7373,
+    "call_wall": 7095,
+    "put_wall": 7000,
+    "largest_negative_gamma_strike": 7000,
+    "largest_positive_gamma_strike": 7095
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative modeled gamma. Median of flip estimates 7167.19, 7365.25, 7373 and 7587 is 7369.125; selected Sikuli level 7373 is near the median. Sikuli signed peaks are 7000 negative and 7095 positive; Bullflow confirms the positive peak. Amon Hen call wall is 7400; GEX Metrix reports both walls at 7000.",
+    "volatility_behavior": "Short gamma can amplify moves in either direction. Sikuli Friday 15:55 ET attributes 17% of gamma to 0-1DTE and 89% to expirations within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "Friday SPX gained 0.28%. March ES indicative change is +0.18%, using the Yahoo 07:09 ET quote of 7145.50 and Archer prior March settlement of 7132.50; Yahoo labels its continuous quote December, but its reference matches March during rollover. Reuters reports futures up 0.19%. Watch 6964, 7000, 7029, 7066, 7095, 7125 and 7168. Amon Hen Friday-close one-sigma range is 6964.36-7167.98. AI financing concerns, recent Fed tightening, producer prices, retail sales and Micron and Oracle earnings are relevant risks. InvesTech NYSE breadth is 1381 advances minus 1305 declines; narrower common-stock and ADR universe reports +31."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.36,
+    "put_call_ratio_volume": 1.26,
+    "skew": "December 11 one-month 25-delta put-minus-call risk reversal is 6.5 volatility points (77th percentile) from I Love Vol and 7.01 from Options Skew Analytics. I Love Vol butterfly is 0.55. Obelion closing OI ratio covers all expirations within 20% of spot.",
+    "zero_dte_dominance": "Market Chameleon December 14 overnight at 06:09 ET: 96230 of 131447 contracts, 73.2%. Same-day ATM IV 24.5%, straddle 55.85 points around options-implied SPX 7082.20. Regular-session share is not yet observable."
+  },
+  "volatility_surface": {
+    "vix": 23.59,
+    "iv_30d_range": [
+      19,
+      20.1
+    ],
+    "iv_percentile": 87,
+    "term_structure": "I Love Vol December 11 ATM IV: 1W 20.2%, 1M 19.0%, 3M 18.9%, 1Y 18.7%. Mild inversion. Options Skew Analytics reports 30D IV 19.36% and 89th percentile. Market Chameleon overnight IV30 20.1%, IV rank 92, distinct from percentile. Yahoo spot VIX 23.59 at 07:17 ET versus Friday close 23.25. Quotes are not synchronized."
+  }
+}
