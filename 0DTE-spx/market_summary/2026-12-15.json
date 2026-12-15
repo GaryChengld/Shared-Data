@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-15T08:26:10-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 6984.58,
+      "daily_high": 7126.6,
+      "daily_low": 6983.69,
+      "open": 7081.46
+    },
+    "vix": 24.61,
+    "add_nyse": -713
+  },
+  "premarket": {
+    "vix": 23.99,
+    "spx_future": 0.46
+  },
+  "gex_data": {
+    "net_gex_min": -97.4,
+    "net_gex_max": -30.35,
+    "gamma_regime": "Negative across GammaFlip, Amon Hen, Options Flow, Sikuli and GEX Metrix; USD billions per 1% move. Models differ in expiry coverage and snapshot time.",
+    "gamma_flip": 7325,
+    "call_wall": 7095,
+    "put_wall": 6900,
+    "largest_negative_gamma_strike": 6900,
+    "largest_positive_gamma_strike": 7095
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Median of five flip estimates: 7105.51, 7310.72, 7325, 7351 and 7513. Selected walls reflect GammaFlip signed peaks, with support from Sikuli for 7095 and Amon Hen and Options Flow for 6900. GEX Metrix reports both walls at 7000.",
+    "volatility_behavior": "Negative modeled gamma may amplify moves in either direction. Sikuli estimates 15% of gamma in 0-1DTE and 89% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX fell 1.15% Monday. March ES at 7086.50, up 32.25 from 7054.25 settlement, at 07:00 ET. Yahoo spot VIX 23.99 at 06:31 ET. NYSE breadth from InvesTech: 1002 advances minus 1715 declines. Watch 6891, 6900, 6984, 7000, 7029, 7078, 7095-7105 and 7127. Amon Hen prior-close one-sigma range 6890.94-7078.22. PPI at 08:30 ET and AI-sector earnings and financing concerns are key risks."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.35,
+    "put_call_ratio_volume": 1.25,
+    "skew": "I Love Vol December 14 one-month 25-delta put-minus-call risk reversal 7.1 volatility points, 81st percentile; butterfly 0.61. Obelion closing OI ratio covers all expirations within 20% of spot.",
+    "zero_dte_dominance": "Market Chameleon December 15 overnight at 06:59 ET: 91767 of 127119 contracts, 72.2%. Same-day ATM IV 26.9%, straddle 58.09 points around options-implied SPX 7029. Regular-session share not yet observable."
+  },
+  "volatility_surface": {
+    "vix": 23.99,
+    "iv_30d_range": [
+      20.3,
+      20.6
+    ],
+    "iv_percentile": 91,
+    "term_structure": "I Love Vol December 14 ATM IV: 1W 22.2%, 1M 20.3%, 3M 19.6%, 1Y 19.3%. Inverted curve. Market Chameleon overnight IV30 20.6%, IV rank 92 distinct from percentile. Quotes are not synchronized."
+  }
+}
