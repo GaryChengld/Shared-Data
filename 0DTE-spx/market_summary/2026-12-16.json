@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-16T08:32:29-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 6893.46,
+      "daily_high": 7025.14,
+      "daily_low": 6893.32,
+      "open": 7019.08
+    },
+    "vix": 25.4,
+    "add_nyse": null
+  },
+  "premarket": {
+    "vix": 24.25,
+    "spx_future": 0.52
+  },
+  "gex_data": {
+    "net_gex_min": -62.11,
+    "net_gex_max": -30.96,
+    "gamma_regime": "Negative across Amon Hen, Sikuli, Options Flow and GEX Metrix; USD billions per 1% move. Different expiry coverage and snapshot times.",
+    "gamma_flip": 7323,
+    "call_wall": 7000,
+    "put_wall": 6800,
+    "largest_negative_gamma_strike": 7000,
+    "largest_positive_gamma_strike": 7095
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Median of five flip estimates: 7045.29, 7258.74, 7323, 7394.09 and 7479. Call wall 7000 is supported by Options Flow, Half on a Double and GEX Metrix; put wall 6800 by Amon Hen and Options Flow. Signed peaks use Sikuli.",
+    "volatility_behavior": "Negative modeled gamma may amplify moves. Sikuli estimates 14% of gamma in 0-1DTE and 88% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX fell 1.30% Tuesday, closing near its low. March ES 6996 versus prior settlement 6959.75, up 0.52%; Reuters reports 0.51% at 07:03 ET. Yahoo spot VIX 24.25 at 07:49 ET. Watch 6800, 6813, 6893, 6936, 6974, 7000, 7025 and 7095. Amon Hen prior-close one-sigma range 6813.26-6973.66. Semiconductor rebound, retail sales, business activity surveys and Fed commentary are relevant risks. Retail sales outcome and exact NYSE ADD not verified."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.33,
+    "put_call_ratio_volume": 1.05,
+    "skew": null,
+    "zero_dte_dominance": "Market Chameleon December 16 overnight at 06:29 ET: 107499 of 148323 contracts, 72.5%. Same-day ATM IV 26.3%, straddle 57.49 points around options-implied SPX 6935.90. Regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 24.25,
+    "iv_30d_range": [
+      21.5,
+      21.562
+    ],
+    "iv_percentile": null,
+    "term_structure": "Market Chameleon overnight ATM IV: December 16 26.3%, December 17 and 18 23.1%, December 22 22.6%, December 24 21.8%. Near-term inversion. Cboe prior-close IV30 21.508-21.562%; overnight IV30 21.5%, IV rank 96 distinct from percentile. Quotes are not synchronized."
+  }
+}
