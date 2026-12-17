@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-17T08:27:00-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 6974.08,
+      "daily_high": 6993.77,
+      "daily_low": 6885.91,
+      "open": 6929.51
+    },
+    "vix": 23.77,
+    "add_nyse": -3
+  },
+  "premarket": {
+    "vix": 21.89,
+    "spx_future": 1.21
+  },
+  "gex_data": {
+    "net_gex_min": -77.5,
+    "net_gex_max": -4.13,
+    "gamma_regime": "Negative across five multi-expiry models: GammaFlip -77.5, Amon Hen -59.03, Options Flow -52.79, Sikuli -37.71 and GEX Metrix -4.13, in USD billions per 1% move. GEX Metrix covers only expirations through December 18. Prior-day 0DTE-only positive gamma is excluded.",
+    "gamma_flip": 7201,
+    "call_wall": 7000,
+    "put_wall": 6900,
+    "largest_negative_gamma_strike": 7000,
+    "largest_positive_gamma_strike": 7600
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative modeled gamma. Median flip of 7053, 7088.44, 7201, 7248 and 7275.28. Walls use the prevailing provider cluster; signed peaks use GammaFlip all-expiry data.",
+    "volatility_behavior": "Negative gamma may amplify directional moves. Sikuli estimates 11% of gamma in 0-1DTE and 89% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX rose 1.17% Wednesday. InvesTech NYSE breadth was 1343 advances minus 1346 declines. CME March ES overnight quote 7044.00, up 84.25 or 1.21% at 20:55 ET December 16; Reuters later reports futures up 1.25% at 04:50 ET, settlement basis not independently verified. Yahoo spot VIX 21.89 at 05:02 ET. Watch 6886-6900, 6974, 6994-7000, 7050-7061, 7088 and 7201. Amon Hen prior-close one-sigma range 6887.63-7060.53. Semiconductor rally, Micron earnings, housing starts, jobless claims and quarterly expiration are relevant catalysts."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.32,
+    "put_call_ratio_volume": 0.92,
+    "skew": "I Love Vol December 16 one-month 25-delta put-minus-call risk reversal 5.7 volatility points, 66th percentile; butterfly 0.50. Options Analysis Suite all-expiry OI ratio 1.32; Obelion restricted-strike ratio 1.34.",
+    "zero_dte_dominance": "Market Chameleon overnight snapshot at 23:39 ET December 16: 42018 of 58441 contracts, 71.9%. Same-day ATM IV 21.0%, straddle 61.05 points around options-implied SPX 7011.53. Regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 21.89,
+    "iv_30d_range": [
+      19.7,
+      20.3
+    ],
+    "iv_percentile": 89,
+    "term_structure": "I Love Vol December 16 ATM IV: 1W 21.3%, 1M 19.7%, 3M 19.5%, 1Y 19.3%. Mild inversion. Market Chameleon overnight IV30 20.3%, IV rank 92 distinct from percentile. Quotes are not synchronized."
+  }
+}
