@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-18T08:32:37-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7196.6,
+      "daily_high": 7198.5,
+      "daily_low": 7055.47,
+      "open": 7055.47
+    },
+    "vix": 20.38,
+    "add_nyse": 1513
+  },
+  "premarket": {
+    "vix": 20.82,
+    "spx_future": -0.16
+  },
+  "gex_data": {
+    "net_gex_min": -46.07,
+    "net_gex_max": -1.14,
+    "gamma_regime": "Negative across multi-expiry models: Options Flow -46.07B, OptionCharts -31.36B, Sikuli -6.98B and Amon Hen -1.14B USD per 1% move. GEX Metrix same-day-only model is +0.13B at 06:15 ET, excluded from the multi-expiry range.",
+    "gamma_flip": 7283.55,
+    "call_wall": 7285,
+    "put_wall": 7000,
+    "largest_negative_gamma_strike": 7000,
+    "largest_positive_gamma_strike": 7285
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative multi-expiry gamma; median of closing flips 7229, 7283.55 and 7292.35. Same-day GEX Metrix flip 7181 and both walls 7200. Selected walls and signed peaks use Sikuli; Options Flow confirms put wall 7000.",
+    "volatility_behavior": "Negative broader gamma may amplify moves, while near-neutral positive same-day gamma may locally dampen them. Sikuli prior-close estimate places 82% of gamma in 0-1DTE and 89% within seven days. Quarterly expiration can materially change exposures; actual dealer inventory is unknown.",
+    "expected_behavior": "SPX gained 3.19% Thursday with NYSE breadth of 2099 advances minus 586 declines. MarketVeo 07:00 ET ES 7249 versus prior settlement 7260.75; InsiderFinance identifies March ESH27 and the same reference. Yahoo VIX 20.82 at 06:36 ET. Watch 7000, 7100, 7127, 7181-7200, 7229, 7266, 7283-7292 and 7400. Amon Hen prior-close one-sigma range 7127.43-7265.77. Micron outlook, quarterly expiration and consumer sentiment are key catalysts."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.36,
+    "put_call_ratio_volume": 0.81,
+    "skew": "December 17 one-month 25-delta put-minus-call risk reversal 5.3 volatility points (57th percentile) from I Love Vol and 5.56 (60th percentile) from Options Skew Analytics. OI ratio is midpoint of Obelion 1.34 and OptionCharts 1.38.",
+    "zero_dte_dominance": "Market Chameleon December 18 overnight at 06:44 ET: 72640 of 95243 contracts, 76.3%. Same-day ATM IV 24.6%, straddle 55.09 points around options-implied SPX 7182.70. Prior regular-session share 59%; current regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 20.82,
+    "iv_30d_range": [
+      16.6,
+      18.4
+    ],
+    "iv_percentile": 79,
+    "term_structure": "I Love Vol December 17 ATM IV: 1W 17.3%, 1M 16.6%, 3M 17.3%, 1Y 18.2%. Mild front-end hump with upward one-to-three-month slope. Cboe closing IV30 16.795%; Options Skew Analytics 16.64% and 80th percentile; Market Chameleon overnight IV30 18.4%, IV rank 82 distinct from percentile. Quotes are not synchronized."
+  }
+}
