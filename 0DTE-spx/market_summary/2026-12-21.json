@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-21T08:30:53-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7301.33,
+      "daily_high": 7317.13,
+      "daily_low": 7181.06,
+      "open": 7199.26
+    },
+    "vix": 17.39,
+    "add_nyse": 944
+  },
+  "premarket": {
+    "vix": 17.71,
+    "spx_future": 0.43
+  },
+  "gex_data": {
+    "net_gex_min": 11.62,
+    "net_gex_max": 16.96,
+    "gamma_regime": "Positive in December 18 closing models: Amon Hen +11.62B, Obelion +13.92B and Sikuli +16.96B USD per 1% move. Friday morning negative GEX is excluded as stale.",
+    "gamma_flip": 7274.22,
+    "call_wall": 7400,
+    "put_wall": 7100,
+    "largest_negative_gamma_strike": 7100,
+    "largest_positive_gamma_strike": 7400
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Positive modeled closing gamma. Median flip of 7187, 7264.67, 7283.77 and 7307.43. Walls and signed peaks follow Amon Hen and Sikuli; Obelion reports alternative walls at 8000 and 7000.",
+    "volatility_behavior": "Positive gamma may dampen moves above the flip; below it hedging may amplify moves. Sikuli estimates 46% of gamma in 0-1DTE and 64% within seven days. Post-expiration positioning may change; actual dealer inventory is unknown.",
+    "expected_behavior": "Friday SPX gained 1.46%. March ES 7404 at 06:06 ET versus Friday settlement 7372, up 0.43%. Spot VIX 17.71 at 06:01 ET. IBD NYSE breadth estimate is 1565 advances minus 621 declines; universe coverage may differ from exchange-wide ADD. Watch 7181, 7241, 7274, 7300, 7317, 7361 and 7400. Amon Hen prior-close one-sigma range 7241.22-7361.44. Holiday-week liquidity, index rebalancing, consumer confidence Tuesday and PCE Wednesday are relevant risks."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.41,
+    "put_call_ratio_volume": 0.73,
+    "skew": "Options Skew Analytics December 18 30-day 25-delta put-minus-call risk reversal 4.94 volatility points, 44th percentile; butterfly 0.72. Obelion all-expiry OI ratio 1.41; alternative surface universe 1.35.",
+    "zero_dte_dominance": "Market Chameleon overnight snapshot at 23:49 ET December 20: 33991 of 45692 contracts, 74.4%. Options-implied SPX 7315.75. Friday regular-session share 67%; Monday regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 17.71,
+    "iv_30d_range": [
+      13.85,
+      15.4
+    ],
+    "iv_percentile": 46,
+    "term_structure": "Options Skew Analytics December 18 ATM IV: 30D 13.85%, 60D 14.62%, 90D 15.30%, 180D 16.40%. Upward slope. Market Chameleon Friday IV30 14.8%, overnight 15.4%, IV rank 59 distinct from percentile. Overnight December 22 ATM IV 22.3%, December 23 17.2%, December 24 15.2%. Quotes are not synchronized."
+  }
+}
