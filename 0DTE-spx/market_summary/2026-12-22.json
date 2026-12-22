@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-22T08:34:11-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7349.16,
+      "daily_high": 7366.67,
+      "daily_low": 7316.62,
+      "open": 7345.25
+    },
+    "vix": 17,
+    "add_nyse": 757
+  },
+  "premarket": {
+    "vix": 17.63,
+    "spx_future": -0.25
+  },
+  "gex_data": {
+    "net_gex_min": 15.23,
+    "net_gex_max": 20.49,
+    "gamma_regime": "Positive in December 21 closing models: GEX Metrix +15.23, Amon Hen +18.02 and Sikuli +20.49 USD billions per 1% move. Expiry coverage differs.",
+    "gamma_flip": 7265,
+    "call_wall": 7400,
+    "put_wall": 7200,
+    "largest_negative_gamma_strike": 7100,
+    "largest_positive_gamma_strike": 7400
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Positive modeled gamma; median flip of 7183, 7265 and 7300.89. Put wall 7200 is an interpolated estimate between Sikuli 7100 and Amon Hen 7300; GEX Metrix reports both walls at 7000. Signed peaks use Sikuli.",
+    "volatility_behavior": "Positive gamma may dampen moves above the flip, but semiconductor news and thin holiday liquidity may overwhelm hedging. Sikuli estimates 37% of gamma in 0-1DTE and 55% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX gained 0.66% Monday. IBD breadth estimate: 1474 advances minus 717 declines; exchange-wide coverage unverified. Admirals reports front futures 7396.25, down 0.25%, and spot VIX 17.63 at approximately 05:05 ET; futures settlement basis not independently verified. Later reports indicate deeper futures losses. Watch 7265, 7300-7301, 7316.62, 7349.16, 7366.67 and 7397-7400. Amon Hen prior-close one-sigma range 7301.10-7397.22. Chip export legislation and 10:00 ET consumer confidence are key catalysts."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.35,
+    "put_call_ratio_volume": 0.74,
+    "skew": "Options Skew Analytics December 21 30-day 25-delta put-minus-call risk reversal 5.04 volatility points, 46th percentile. OptionCharts all-expiry OI ratio 1.35.",
+    "zero_dte_dominance": "Market Chameleon overnight snapshot at 23:49 ET December 21: 30935 of 39070 contracts, 79.2%. Same-day ATM IV 13.5%, straddle 40.82 points around options-implied SPX 7343.65. Regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 17.63,
+    "iv_30d_range": [
+      13.33,
+      14.3
+    ],
+    "iv_percentile": 40,
+    "term_structure": "Options Skew Analytics December 21 ATM IV30 13.33%, 90D/30D ratio 1.112, implying 90D IV approximately 14.82%. Upward medium-term slope. Market Chameleon overnight IV30 14.3%, IV rank 45 distinct from percentile; December 22 ATM IV 13.5%, December 23 12.1%, December 24 11.4%, December 31 13.4%. Quotes are not synchronized."
+  }
+}
