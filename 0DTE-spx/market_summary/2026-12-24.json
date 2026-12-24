@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-24T08:25:26-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7378.44,
+      "daily_high": 7380.31,
+      "daily_low": 7301.82,
+      "open": 7316.93
+    },
+    "vix": 15.68,
+    "add_nyse": 698
+  },
+  "premarket": {
+    "vix": 15.57,
+    "spx_future": 0.23
+  },
+  "gex_data": {
+    "net_gex_min": 21.9,
+    "net_gex_max": 31.83,
+    "gamma_regime": "Positive across December 23 closing models: GammaFlip +21.90B, Amon Hen +30.55B and Sikuli +31.83B USD per 1% move. Earlier negative gamma estimates based on December 22 positioning are excluded.",
+    "gamma_flip": 7315.96,
+    "call_wall": 7400,
+    "put_wall": 7250,
+    "largest_negative_gamma_strike": 7250,
+    "largest_positive_gamma_strike": 7400
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Positive modeled gamma. Median of three closing gamma flips: Sikuli 7292, Amon Hen 7315.96 and GammaFlip 7339. Amon Hen and Sikuli agree on the 7400 call wall and 7250 put wall. GammaFlip identifies alternative all-expiry signed peaks at 7500 and 7000.",
+    "volatility_behavior": "Positive dealer gamma may dampen directional moves and encourage mean reversion above the gamma transition region. Sikuli estimates 45% of gamma in 0-1DTE and 59% within seven days. Reduced Christmas Eve liquidity may weaken the stabilizing effect of dealer hedging. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX gained 0.82% Wednesday. IBD NYSE breadth was 1441 advances minus 743 declines. March ES traded at 7458.75 at 06:10 ET, up 17.25 points from the reported prior reference of 7441.50, equivalent to 0.23%. Official settlement was not independently verified. Yahoo spot VIX was 15.57 at 07:34 ET. Watch 7250, 7292, 7301.82, 7315.96, 7339, 7340.36, 7378.44, 7380.31, 7400 and 7416.52. Amon Hen prior-close one-sigma range is 7344.56-7412.32. OptionsMovement estimates a range of 7340.36-7416.52. The US-China trade truce extension supports sentiment, while semiconductor export restrictions and Treasury yields near 5% remain risks. Christmas Eve equity trading closes at 13:00 ET. The shortened session and reduced liquidity are important considerations for same-day options."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": null,
+    "put_call_ratio_volume": 0.61,
+    "skew": "Options Skew Analytics December 23 30-day 25-delta put-minus-call risk reversal is 4.69 volatility points, at the 39th historical percentile. Downside protection remains more expensive than equivalent upside exposure, but skew is below its historical median.",
+    "zero_dte_dominance": "Market Chameleon December 24 overnight session: 57686 of 80945 contracts, equivalent to 71.3%. Overnight call volume 50384 and put volume 30561. Same-day ATM IV is 10.6%, with an ATM straddle of 20.47 points, approximately 0.28% of the index. OptionsMovement prior-close expected move is 38.08 points, or 0.52%. Current regular-session volume share is unavailable."
+  },
+  "volatility_surface": {
+    "vix": 15.57,
+    "iv_30d_range": [
+      12.47,
+      12.47
+    ],
+    "iv_percentile": 17,
+    "term_structure": "Options Skew Analytics December 23 ATM IV30 is 12.47%, with a 90D/30D ratio of 1.151, implying approximately 14.35% 90-day IV. The medium-term volatility curve slopes upward. Market Chameleon overnight ATM IV: December 24 10.6%, December 28 10.2%, December 29 10.2%, December 30 10.5%, December 31 11.3%, January 4 11.8% and January 5 11.8%. The short-term surface reflects holiday-related compression. The IV30 range contains one verified observation rather than independent lower and upper estimates. Quotes are not synchronized."
+  }
+}
