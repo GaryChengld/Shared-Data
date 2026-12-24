@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-23T08:34:12-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7318.07,
+      "daily_high": 7322.54,
+      "daily_low": 7277.36,
+      "open": 7313.68
+    },
+    "vix": 17.35,
+    "add_nyse": 154
+  },
+  "premarket": {
+    "vix": 17.21,
+    "spx_future": 0.11
+  },
+  "gex_data": {
+    "net_gex_min": -4.3,
+    "net_gex_max": 10.44,
+    "gamma_regime": "Mixed, near the gamma transition zone. December 22 closing models: GammaFlip -4.30B, Amon Hen +4.49B and Sikuli +10.44B USD per 1% move. Earlier intraday estimates are excluded from the closing range.",
+    "gamma_flip": 7307.26,
+    "call_wall": 7400,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7000,
+    "largest_positive_gamma_strike": 7400
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Mixed with a modest positive bias at the previous close. Median closing gamma flip of 7281, 7307.26 and 7327. Amon Hen identifies 7300 as the put wall, Sikuli identifies 7250, and GammaFlip identifies 7000 as the largest negative gamma strike.",
+    "volatility_behavior": "Gamma positioning is sensitive to relatively small spot movements around 7300-7330. Positive gamma may suppress volatility above this region, while negative gamma may amplify downside moves below it. Sikuli estimates 33% of gamma in 0-1DTE and 52% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX declined 0.42% Tuesday amid semiconductor weakness and chip export restrictions. IBD NYSE breadth was 1165 advances minus 1011 declines. March ES traded at 7391.50 at 06:30 ET, up 8 points from the reported prior reference of 7383.50; official settlement was not independently verified. Yahoo spot VIX was 17.21 at 07:25 ET. Watch 7250, 7266.73, 7277.36, 7281, 7300-7307, 7318.07, 7327, 7369.41 and 7400. Amon Hen prior-close one-sigma range is 7266.73-7369.41. PCE inflation, GDP, durable goods, jobless claims, semiconductor policy uncertainty and reduced holiday liquidity are important catalysts. The 08:30 ET economic release outcomes have not been verified."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.36,
+    "put_call_ratio_volume": 0.99,
+    "skew": "Options Skew Analytics December 22 30-day 25-delta put-minus-call risk reversal 5.19 volatility points, 52nd percentile, with butterfly 0.75. I Love Vol reports 4.9 volatility points, 47th percentile. Open interest ratio uses Options Skew Analytics; volume ratio uses the current overnight Market Chameleon snapshot.",
+    "zero_dte_dominance": "Market Chameleon overnight snapshot at 23:49 ET December 22: 41619 of 53675 contracts, 77.54%. Options-implied SPX 7306.45. Overnight put volume 26682 and call volume 26993. Current regular-session share is unavailable. OptionsMovement prior-close expected move for December 23 is approximately 56.23 points, with an implied range of 7261.84-7374.30."
+  },
+  "volatility_surface": {
+    "vix": 17.21,
+    "iv_30d_range": [
+      13.4,
+      14.9
+    ],
+    "iv_percentile": 44,
+    "term_structure": "Normal upward-sloping medium-term volatility structure. Options Skew Analytics December 22 ATM IV: 30D 13.71%, 60D 14.36%, 90D 15.04%, 180D 16.16%. I Love Vol ATM IV: 1W 10.7%, 1M 13.4%, 3M 15.1%, 1Y 17.3%. Cboe closing IV30 13.561%. Market Chameleon overnight IV30 14.9%, IV rank 52 distinct from percentile. Options Skew Analytics one-year IV percentile is 44; I Love Vol implies 39. Quotes are not synchronized."
+  }
+}
