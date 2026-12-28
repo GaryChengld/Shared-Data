@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-28T08:32:58-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7430.93,
+      "daily_high": 7436.59,
+      "daily_low": 7393.87,
+      "open": 7396.35
+    },
+    "vix": 14.82,
+    "add_nyse": 1282
+  },
+  "premarket": {
+    "vix": 17.24,
+    "spx_future": -0.61
+  },
+  "gex_data": {
+    "net_gex_min": 11.28,
+    "net_gex_max": 36.11,
+    "gamma_regime": "Positive at the December 24 close; potentially mixed near the projected open. FinzData +11.28B, Sikuli +34.59B, GammaFlip +35.2B and Amon Hen +36.11B USD per 1% move. Models use different expiry coverage and spot inputs.",
+    "gamma_flip": 7341.26,
+    "call_wall": 7500,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 7500
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Positive prior-close gamma, but overnight implied spot near 7392 is below the upper model flips of 7394-7396. Consensus flip is the median of five estimates: 7311, 7335, 7341.26, 7394.09 and 7396. GammaFlip signed peaks are 7300 and 7500. Wave Radar December 28 expiry alone shows +2.79B GEX, flip 7311.58 and call wall 7450.",
+    "volatility_behavior": "Positive gamma may moderate moves above the consensus flip, but downside acceleration is possible near or below individual model flips. Sikuli estimates 48% of gamma in 0-1DTE and 86% within seven days. Actual dealer inventory is unknown. Overnight volatility has risen materially.",
+    "expected_behavior": "Previous trading session was December 24; SPX gained 0.71%. IBD breadth was 1730 advances minus 448 declines. March ES at 7448.75 at 07:08 ET was down 45.50 points or 0.61% against a reported reference of 7494.25; the official settlement was not independently verified. Spot VIX 17.24 at 07:36 ET; prior close 14.82 from Sikuli, versus 14.85 on SPXSet. Chip export restrictions, potential Chinese retaliation, geopolitical uncertainty and thin year-end liquidity weigh on sentiment. Watch 7300, 7311, 7341, 7388.95, 7393.87-7396, 7430.93, 7436.59, 7450 and 7500. Amon Hen prior-close expected range 7388.95-7472.91; OptionsMovement range 7408.89-7452.97 may understate the overnight repricing. Advance economic indicators were scheduled for 08:30 ET; release results not verified. Fed minutes are due Wednesday."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.35,
+    "put_call_ratio_volume": 0.9,
+    "skew": "December 24 one-month 25-delta put-minus-call risk reversal was 3.7-3.9 volatility points across I Love Vol and Stocknear. I Love Vol skew percentile 16. All-expiry OI ratio estimated at 1.35 from OptionCharts 1.34 and Options Analysis Suite 1.36.",
+    "zero_dte_dominance": "Market Chameleon overnight snapshot at 06:39 ET: 125104 of 169149 contracts, 74.0%. Calls 89169, puts 79980. Options-implied SPX 7392.25; same-day ATM IV 15.2%, straddle 35.06 points. Regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 17.24,
+    "iv_30d_range": [
+      11.4,
+      13.6
+    ],
+    "iv_percentile": 3,
+    "term_structure": "I Love Vol December 24 ATM IV: 1W 9.3%, 1M 11.4%, 3M 14.0%, 1Y 16.8%. Prior-close IV percentile approximately 3, versus Stocknear 0 and ApexVol reported percentile 10. Market Chameleon overnight IV30 13.6%, IV rank 17 (not percentile). Overnight ATM IV by expiry: Dec 28 15.2%, Dec 29 12.5%, Dec 30 12.1%, Dec 31 12.6%, Jan 4 12.8%. Front-end inversion with upward medium-term slope at the prior close. Current IV percentile unavailable; reported percentile is prior-close. Quotes are not synchronized."
+  }
+}
