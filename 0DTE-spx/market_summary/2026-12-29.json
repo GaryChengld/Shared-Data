@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-29T08:31:38-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7418.97,
+      "daily_high": 7422.55,
+      "daily_low": 7379.1,
+      "open": 7395
+    },
+    "vix": 15.43,
+    "add_nyse": -228
+  },
+  "premarket": {
+    "vix": 16.03,
+    "spx_future": -0.13
+  },
+  "gex_data": {
+    "net_gex_min": 21.1,
+    "net_gex_max": 27.935,
+    "gamma_regime": "Positive in December 28 near-close models; net GEX in USD billions per 1% move, with differing coverage. GammaFlip 21.1, Obelion 21.54, Sikuli 23.19, Amon Hen 25.94 and AgentMarts 27.935.",
+    "gamma_flip": 7362.07,
+    "call_wall": 7500,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 7500
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Positive modeled gamma. Median of six flip estimates: 7352, 7353.63, 7359.14, 7365, 7379 and 7388.72. Most sources agree on 7500 and 7300 walls; BeyondOption same-day walls are 7440 and 7370.",
+    "volatility_behavior": "Dealer hedging may dampen moves above the flip; below the transition zone downside moves may accelerate. Sikuli estimates 22% of gamma in 0-1DTE and 52% within seven days. Actual dealer inventory is unknown.",
+    "expected_behavior": "December 28 SPX fell 0.16% but recovered from its opening weakness. NYSE breadth was 1221 advances versus 1449 declines. March ES at 7470.50 at 07:26 ET was down 9.75 points against the reported prior reference of 7480.25; official settlement not independently verified. Spot VIX 16.03 at 06:59 ET; prior close 15.43 on Investing.com versus 15.46 on SPXSet. Watch 7300, 7362, 7370-7379, 7400, 7418.97, 7422.55, 7440 and 7500. OptionsMovement expected range 7373.61-7464.33; Amon Hen 7377.98-7459.96. Rising Treasury yields above 5%, chip export restrictions, Cuba-related geopolitical uncertainty and thin year-end liquidity remain risks. Fed minutes are due December 30."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.34,
+    "put_call_ratio_volume": 0.92,
+    "skew": "December 28 one-month 25-delta put-minus-call risk reversal 3.9-4.53 volatility points across I Love Vol and Options Skew Analytics. OI ratio from OptionCharts and Options Analysis Suite; volume ratio from Market Chameleon prior regular session.",
+    "zero_dte_dominance": "Market Chameleon December 29 overnight snapshot: 80873 of 117908 contracts, 68.6%. Same-day ATM IV 13.2%, straddle 29.99 points. December 28 regular-session share approximately 74%. Current regular-session share unavailable."
+  },
+  "volatility_surface": {
+    "vix": 16.03,
+    "iv_30d_range": [
+      11.8,
+      12.47
+    ],
+    "iv_percentile": 17,
+    "term_structure": "December 28 ATM IV30 11.8% from I Love Vol and 12.47% from Options Skew Analytics; Market Chameleon curb snapshot 12.4%. Options Skew Analytics IV percentile 17; I Love Vol implies approximately 6. Prior-close medium-term curve upward: I Love Vol 1W 9.3%, 1M 11.8%, 3M 13.8%, 1Y 16.8%. Overnight ATM IV by expiry: Dec 29 13.2%, Dec 30 10.9%, Dec 31 11.3%, Jan 4 11.6%, Jan 5 11.4%. Front-end inversion; quotes not synchronized."
+  }
+}
