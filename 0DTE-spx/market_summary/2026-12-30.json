@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-30T08:31:46-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7393.4,
+      "daily_high": 7418.03,
+      "daily_low": 7376.74,
+      "open": 7406.85
+    },
+    "vix": 15.55,
+    "add_nyse": -460
+  },
+  "premarket": {
+    "vix": 15.58,
+    "spx_future": 0.15
+  },
+  "gex_data": {
+    "net_gex_min": 9.27,
+    "net_gex_max": 12.92,
+    "gamma_regime": "Positive across December 29 closing models: Obelion 9.27B, GammaFlip 9.5B, Sikuli 11.19B, ZeroGEX 12.24B and Amon Hen 12.92B USD per 1% move. Earlier snapshots excluded.",
+    "gamma_flip": 7370.76,
+    "call_wall": 7500,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 7500
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Positive but close to transition. Median of five closing flips: 7364, 7367, 7370.76, 7379 and 7388.42. ZeroGEX identifies alternative walls at 7400 and 7350; Obelion at 7400 and 7000. GammaFlip signed peaks are 7500 and 7300.",
+    "volatility_behavior": "Positive gamma may dampen moves above the flip, but the cushion has weakened. Sikuli estimates 26% of gamma in 0-1DTE and 52% within seven days. Actual dealer inventory is unknown. Fed minutes may disrupt range containment.",
+    "expected_behavior": "SPX fell 0.34% Tuesday. IBD NYSE breadth was 862 advances minus 1322 declines. Investing.com spot VIX 15.58 at 07:32 ET; Yahoo futures up 0.15% at 07:35 ET, with official settlement reference not independently verified. Watch 7300, 7350, 7364-7388, 7376.74, 7393.40, 7400, 7418.03, 7440 and 7500. OptionsMovement prior-close expected range 7346.22-7440.58; Amon Hen 7352.74-7434.06. Fed minutes at 14:00 ET, Treasury yields near 5.08%, semiconductor rebound and thin year-end liquidity are key factors."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.34,
+    "put_call_ratio_volume": 1.05,
+    "skew": "Options Skew Analytics December 29 30-day 25-delta put-minus-call risk reversal 4.60 volatility points, 36th historical percentile. OI ratio from OptionCharts and InsiderFinance; volume ratio from Market Chameleon prior regular session.",
+    "zero_dte_dominance": "December 29 regular-session share 71.1% (3541529 of 4980676 contracts); overnight share 66.8%. December 30 overnight share could not be verified. Obelion prior-close same-day expiry ATM IV 14.4%, straddle 27.80 points."
+  },
+  "volatility_surface": {
+    "vix": 15.58,
+    "iv_30d_range": [
+      11.9,
+      12.46
+    ],
+    "iv_percentile": 16,
+    "term_structure": "December 29 ATM IV30 11.9% from OptionsMatrixPro, 12.332-12.458% from Cboe and 12.46% from Options Skew Analytics. IV percentile 16 from Options Skew Analytics versus 7 from OptionsMatrixPro. 90D/30D ratio 1.123 implies 90D IV approximately 13.99%, upward medium-term slope. Current overnight surface unavailable; quotes are not synchronized."
+  }
+}
