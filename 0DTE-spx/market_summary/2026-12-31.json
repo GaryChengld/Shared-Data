@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-12-31T08:25:59-05:00",
+  "previous_day": {
+    "spx": {
+      "close": 7331.44,
+      "daily_high": 7401.7,
+      "daily_low": 7300.64,
+      "open": 7397.32
+    },
+    "vix": 16.85,
+    "add_nyse": -1416
+  },
+  "premarket": {
+    "vix": 17.85,
+    "spx_future": -0.51
+  },
+  "gex_data": {
+    "net_gex_min": -43.63,
+    "net_gex_max": -12.44,
+    "gamma_regime": "Negative across December 30 closing and near-close models. Obelion -43.63B, GammaFlip -31.6B, Amon Hen -17.06B and Sikuli -12.44B USD per 1% move. Models differ in expiration coverage and calculation methodology.",
+    "gamma_flip": 7367.86,
+    "call_wall": 7500,
+    "put_wall": 7300,
+    "largest_negative_gamma_strike": 7300,
+    "largest_positive_gamma_strike": 7500
+  },
+  "dealer_positioning": {
+    "gamma_regime": "Negative gamma. Median of five closing or near-close gamma flip estimates: Obelion 7363.73, Sikuli 7366, Amon Hen 7367.86, Gexa 7380 and GammaFlip 7386. The 7300 put wall is particularly significant given the overnight options-implied SPX level of 7307.20.",
+    "volatility_behavior": "Negative dealer gamma can amplify directional movements in both directions. Sikuli estimates 45% of gamma concentrated in 0-1DTE and 52% within seven days. Overnight put-heavy volume and rising implied volatility indicate increased downside risk. Actual dealer inventory is unknown.",
+    "expected_behavior": "SPX declined 0.84% Wednesday with substantially negative NYSE breadth: 386 advances versus 1802 declines. Barron's reports S&P 500 futures down 0.51%; official settlement reference was not independently verified. SquawkFlow spot VIX reached 17.85 at 06:53 ET. Market Chameleon options-implied SPX was 7307.20 at 05:54 ET. Key levels are 7250, 7274.90-7285.89, 7300, 7331.44, 7363.73-7386, 7401.70 and 7500. Amon Hen prior-close expected range is 7274.90-7387.98; SPXMoves estimates 7278.55-7384.33. Rising Treasury yields, AI investment uncertainty, higher crude oil prices, geopolitical tensions and year-end portfolio adjustments may increase volatility. Weekly jobless claims are scheduled for release. A sustained break below 7300 could increase downside acceleration; recovery above the gamma transition zone could moderate volatility."
+  },
+  "options_flow": {
+    "put_call_ratio_oi": 1.41,
+    "put_call_ratio_volume": 1.44,
+    "skew": "December 30 one-month 25-delta put-minus-call risk reversal ranged from 4.8 volatility points at I Love Vol to 5.24 at Options Skew Analytics. Downside protection carries a material premium. Aggregate open-interest ratio is from Obelion. Volume ratio reflects the current overnight session rather than the previous regular session.",
+    "zero_dte_dominance": "Market Chameleon December 31 overnight snapshot at 05:54 ET: 89563 of 116483 contracts, approximately 76.9%. Put volume 68746 versus call volume 47737. The December 30 regular-session 0DTE share was approximately 71.9%. Current regular-session share is unavailable."
+  },
+  "volatility_surface": {
+    "vix": 17.85,
+    "iv_30d_range": [
+      12.6,
+      14.9
+    ],
+    "iv_percentile": 29.5,
+    "term_structure": "December 30 ATM IV30 estimates: OptionsMatrixPro 12.6%, I Love Vol 13.4%, Cboe 13.461-13.77%, Options Skew Analytics 13.56% and OptionCharts 13.8%. Market Chameleon December 31 overnight IV30 increased to 14.9%. Prior-close IV percentile estimated at 29.5, the midpoint of OptionsMatrixPro 20 and I Love Vol implied percentile 39. Overnight IV rank is 45, which is not IV percentile. I Love Vol prior-close ATM IV by maturity: 1W 11.7%, 1M 13.4%, 3M 14.6%, 1Y 17.1%. OptionCharts expiry-specific IV: Dec 31 17.2%, Jan 4 10.5%, Jan 5 11.5%, Jan 6 12.1%, Jan 7 12.5% and Jan 8 13.2%. Front-end inversion combined with an upward medium-term slope. Current overnight full volatility surface and IV percentile could not be verified. Quotes are not synchronized."
+  }
+}
